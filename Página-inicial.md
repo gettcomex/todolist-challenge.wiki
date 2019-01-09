@@ -1,0 +1,35 @@
+### Requisitos não funcionais:
+- [ ] Server
+  - [ ] Aplicar testes usando o conceito de BDD
+    - [ ] Usar o [RSpec](http://rspec.info/)
+
+### Requisitos funcionais:
+- [ ] Client (React)
+  - [ ] Possuir um campo do tipo texto no centro da tela
+    - [ ] Permitir o usuário digitar no campo
+    - [ ] Quando estiver com foco no campo e clicar na tecla ENTER, deve:
+      - [ ] Enviar cadastrar a `tarefa` para o servidor
+      - [ ] Adicionar a tarefa na listagem
+      - [ ] Limpar o campo
+  - [ ] Possuir uma listagem abaixo do campo de texto
+    - [ ] Deve listar as `tarefas` ordenadas por `Data de criação`
+    - [ ] Deve possuir três opções de filtro na listagem:
+      - [ ] Todos `(opção padrão, mostra todas as tarefas)`
+      - [ ] Em andamento
+      - [ ] Concluídas
+    - [ ] Do lado de cada campo da listagem, deve exibir um `X` para excluir o registro
+      - [ ] Ao clicar no `X`, deve exibir uma mensagem de confirmação
+        - [ ] Caso confirmar, deve:
+          - Efetuar a exclusão no servidor
+          - Remover o item da listagem
+    - [ ] Ao clicar duas vezes em algum item da listagem, deve trocar o campo por um elemento `input`
+      - [ ] Se o usuário alterar o valor e teclar ENTER, deve:
+        - [ ] Atualizar a `tarefa` no servidor
+        - [ ] Trocar o `input` para o modo de visualização com a informação atualizada
+      - [ ] Se o usuário teclar ESC, deve:
+        - [ ] Trocar o `input` para o modo de visualização, voltando a informação para o estado anterior
+- [ ] Server (Rails)
+  - [ ] Permitir cadastrar uma `tarefa (todo)`
+  - [ ] Permitir marcar uma `tarefa` como `completa`
+  - [ ] Permitir desmarcar uma `tarefa` como `completa`, voltando para o status de `andamento`
+  - [ ] Permitir excluir uma `tarefa`
