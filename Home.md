@@ -2,7 +2,15 @@
 
 - Para todas as etapas do desafio deve ser criado uma branch conforme especificado na etapa, e ao fim da etapa deve ser feito um `Pull Request` no seu próprio repositório da branch criada para a branch `develop`. Neste momento, será feito a etapa de `code review`, onde alguém irá avaliar o seu código e as funcionalidades esperadas. Se houver alguma inconsistência, o código voltará para ser reajustado. Depois de finalizar a etapa de `code review`, deve ser feito o merge dessa branch na `develop` e a branch criada **NÃO DEVE SER EXCLUÍDA** do projeto. Lembrar que a cada etapa, você deve ir para a branch `develop`, atualizar ela localmente (caso foi feito um PR, somente o repositório remoto foi atualizado) e criar a nova branch conforme especificado na etapa.
 
-### Etapa 1 - feature/only-client-side
+### Etapa 1 - feature/only-server-side
+- [ ] Criar a branch `feature/only-server-side` a partir da `develop`
+  - [ ] Atender os requisitos funcionais descritos mais abaixo
+  - [ ] A API deve ser criada usando o padrão `REST`
+  - [ ] Aplicar testes automatizados (BDD)
+    - [ ] Usar o [RSpec](http://rspec.info/)
+    - [ ] Usar o [FactoryBot](https://github.com/thoughtbot/factory_bot_rails)
+
+### Etapa 2 - feature/only-client-side
 - [ ] Iniciar o desenvolvimento na branch `master`
   - [ ] Criar a estrutura básica do desafio conforme o tutorial no [README](https://github.com/gettcomex/todolist-challenge)
 - [ ] Criar a branch `develop` a partir da `master`
@@ -24,14 +32,6 @@
         - Ou qualquer outro que você achar adequado
   - [ ] Nos requisitos que dizem para enviar para o `servidor`, neste momento deve salvar as `tarefas` somente em memória
     - Não tem problema perder as informações se a página sofrer `refresh`
-
-### Etapa 2 - feature/only-server-side
-- [ ] Criar a branch `feature/only-server-side` a partir da `develop`
-  - [ ] Atender os requisitos funcionais descritos mais abaixo
-  - [ ] A API deve ser criada usando o padrão `REST`
-  - [ ] Aplicar testes automatizados (BDD)
-    - [ ] Usar o [RSpec](http://rspec.info/)
-    - [ ] Usar o [FactoryBot](https://github.com/thoughtbot/factory_bot_rails)
 
 ### Etapa 3 - feature/integration-server-client
 - [ ] Criar a branch `feature/integration-server-client` a partir da `develop`
