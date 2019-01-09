@@ -2,6 +2,8 @@
 
 - Para todas as etapas do desafio deve ser criado uma branch conforme especificado na etapa, e ao fim da etapa deve ser feito um `Pull Request` no seu próprio repositório da branch criada para a branch `develop`. Neste momento, será feito a etapa de `code review`, onde alguém irá avaliar o seu código e as funcionalidades esperadas. Se houver alguma inconsistência, o código voltará para ser reajustado. Depois de finalizar a etapa de `code review`, deve ser feito o merge dessa branch na `develop` e a branch criada **NÃO DEVE SER EXCLUÍDA** do projeto. Lembrar que a cada etapa, você deve ir para a branch `develop`, atualizar ela localmente (caso foi feito um PR, somente o repositório remoto foi atualizado) e criar a nova branch conforme especificado na etapa.
 
+- Como base para o projeto, você pode ver as funcionalidades do [React - TodoMVC](http://todomvc.com/examples/react), que atendem a maioria dos casos descritos logo abaixo.
+
 ### Etapa 1 - feature/only-server-side
 - [ ] Criar a branch `feature/only-server-side` a partir da `develop`
   - [ ] Atender os requisitos funcionais descritos mais abaixo
