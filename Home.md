@@ -17,7 +17,7 @@
         - [Grouping by file type](https://reactjs.org/docs/faq-structure.html#grouping-by-file-type)
         - [Mapping by route/ui hierarchy](https://gist.github.com/ryanflorence/daafb1e3cb8ad740b346)
         - Ou qualquer outro que você achar adequado
-      - Para a UI, você não precisa implementar a tela na mão, você pode usar um [UI Framework](https://github.com/brillout/awesome-react-components#ui-frameworks):
+      - Para a UI, você não precisa implementar todo o CSS manualmente, você pode usar um [UI Framework](https://github.com/brillout/awesome-react-components#ui-frameworks):
         - [Reactstrap](https://github.com/reactstrap/reactstrap)
         - [Material-UI](https://github.com/mui-org/material-ui)
         - [Ant Design](https://github.com/ant-design/ant-design)
