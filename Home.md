@@ -109,4 +109,4 @@
 
 ## Requisitos não-funcionais
 - [ ] Usar o `Docker` com `docker-compose` para levantar o serviço
-  - [ ] O `docker-compose` deve ser responsável por levantar tanto o serviço de `front-end` quanto o serviço de `back-end`
+  - [ ] O `docker-compose` deve ser responsável por levantar tanto o serviço de `front-end`, o serviço de `back-end` e o serviço de `database` (você pode escolher o banco de dados que quiser usar)
