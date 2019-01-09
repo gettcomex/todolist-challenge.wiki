@@ -101,12 +101,12 @@
     - [ ] Se o usuário teclar ESC, deve:
       - [ ] Trocar o `input` para o modo de visualização, voltando a informação para o estado anterior
 
-### Requisitos funcionais (Server):
+## Requisitos funcionais (Server):
 - [ ] Permitir cadastrar uma `tarefa (todo)`
 - [ ] Permitir marcar uma `tarefa` como `completa`
 - [ ] Permitir desmarcar uma `tarefa` como `completa`, voltando para o status de `andamento`
 - [ ] Permitir excluir uma `tarefa`
 
-### Requisitos não-funcionais
+## Requisitos não-funcionais
 - [ ] Usar o `Docker` com `docker-compose` para levantar o serviço
   - [ ] O `docker-compose` deve ser responsável por levantar tanto o serviço de `front-end` quanto o serviço de `back-end`
