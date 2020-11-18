@@ -4,6 +4,15 @@
 
 - Como base para o projeto, você pode ver as funcionalidades do [React - TodoMVC](http://todomvc.com/examples/react), que atendem a maioria dos casos descritos logo abaixo.
 
+## Instruções de entrega do desafio
+1. Primeiro, faça um fork deste projeto para sua conta no Github (crie uma se você não possuir).
+1. Em seguida, implemente o projeto tal qual descrito abaixo, em seu próprio fork.
+1. Por fim, empurre todas as suas alterações para o seu fork no Github e envie um pull request para este repositório original.
+
+## Instruções alternativas de entrega do desafio (caso você não queira que sua submissão seja pública)
+1. Faça um clone deste repositório.
+1. Em seguida, implemente o projeto tal qual descrito abaixo, em seu clone local.
+
 ### Etapa 1 - feature/only-server-side
 - [ ] Criar a branch `feature/only-server-side` a partir da `develop`
   - [ ] Atender os requisitos funcionais descritos mais abaixo
